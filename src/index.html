@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <script type="module" src="./index.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1 class="header">To Do List</h1>
+    <div id="container">
+    </div>
+
+    <dialog id="add-project-dialog">
+        <div>
+            <h4>Add Project</h4>
+            <button commandfor="add-project-dialog" command="close" class="btn">X</button>
+        </div>
+        <form>
+            <div>
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" required>
+            </div>
+            <button type="submit" class="btn add-project">Add</button>
+        </form>
+    
+    </dialog>
+
+    <dialog id="add-task-dialog">
+        <div>
+            <h4>Add Task</h4>
+            <button commandfor="add-task-dialog" command="close" class="btn">X</button>
+        </div>
+        <form>
+            <div>
+                <label for="title">Title</label>
+                <input type="text" name="title" id="title" required>
+            </div>
+            <div>
+                <label for="description">Description</label>
+                <input type="text" name="description" id="description" required>
+            </div>
+            <div>
+                <label for="dueDate">Due Date</label>
+                <input type="date" name="dueDate" id="dueDate" required>
+            </div>
+            <div>
+                <label for="priority">Priority</label>
+                <select name="priority" id="priority">
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Add</button>
+        </form>
+    </dialog>
+
+    <dialog id="edit-task-dialog">
+        <div>
+            <h4>EditTask</h4>
+            <button commandfor="edit-task-dialog" command="close" class="btn">X</button>
+        </div>
+        <form>
+            <div>
+                <label for="title">Title</label>
+                <input type="text" name="title" id="title" required>
+            </div>
+            <div>
+                <label for="description">Description</label>
+                <input type="text" name="description" id="description" required>
+            </div>
+            <div>
+                <label for="dueDate">Due Date</label>
+                <input type="date" name="dueDate" id="dueDate" required>
+            </div>
+            <div>
+                <label for="priority">Priority</label>
+                <select name="priority" id="priority">
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Update</button>
+        </form>
+    
+    </dialog>
+</body>
+</html>
